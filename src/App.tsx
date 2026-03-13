@@ -27,7 +27,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-300 font-mono selection:bg-emerald-500/30">
+    <div className="w-full min-h-screen bg-zinc-950 text-zinc-300 font-mono selection:bg-emerald-500/30 overflow-x-hidden">
       <AnimatedBackground />
       
       <AnimatePresence mode="wait">
@@ -42,7 +42,7 @@ export default function App() {
             className="relative z-10"
           >
             <Navigation />
-            <main className="w-full px-6 md:px-12 lg:px-24 py-12 md:py-24 space-y-32">
+            <main className="w-full px-4 sm:px-6 lg:px-8 py-12 md:py-24 space-y-32">
               <Hero />
               <Achievements />
               <Education />

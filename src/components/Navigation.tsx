@@ -31,7 +31,7 @@ export const Navigation: React.FC = () => {
         animate={{ y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
       >
-        <div className="w-full px-6 md:px-12 lg:px-24 h-16 flex items-center justify-between">
+        <div className="w-full px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <a href="#" className="text-xl font-bold tracking-tighter text-emerald-500">~/AJ</a>
           
           <nav className="hidden md:flex gap-8">
